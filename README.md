@@ -12,13 +12,14 @@ This repository is the companion to the [AI Finance Transformation Playbook](htt
 | [`02-knowledge-base`](02-knowledge-base) | [Glossary](02-knowledge-base/glossary.md), [core concepts](02-knowledge-base/core-concepts.md), [tool landscape](02-knowledge-base/tool-landscape.md), [finance process primers](02-knowledge-base/finance-process-primers.md) |
 | [`03-standards`](03-standards) | [Tool and model approval criteria](03-standards/tool-and-model-approval-criteria.md), [prompt library](03-standards/prompt-library.md), [evaluation set templates](03-standards/evaluation-set-templates.md), [agent design patterns](03-standards/agent-design-patterns.md), [documentation standards](03-standards/documentation-standards.md) |
 | [`04-maturity-and-roadmap`](04-maturity-and-roadmap) | [Maturity model](04-maturity-and-roadmap/maturity-model.md), [12-month CoE build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md), [value scorecard](04-maturity-and-roadmap/value-scorecard.md), [CFO pitch deck](04-maturity-and-roadmap/coe-pitch-deck.pptx) |
+| [`05-milestone-plans`](05-milestone-plans) | [30-day plan](05-milestone-plans/30-day-plan.md), [90-day plan](05-milestone-plans/90-day-plan.md), [6-month plan](05-milestone-plans/6-month-plan.md), [1-year plan](05-milestone-plans/1-year-plan.md): goals, milestones, benchmarks and gate criteria |
 
 Every document is in Markdown with a formatted Word version beside it. The pitch deck is a PowerPoint file.
 
 ## Start here
 
 - **New to the CoE?** Read [core concepts](02-knowledge-base/core-concepts.md), then the [charter](01-charter/coe-charter.md).
-- **Setting up a CoE?** Read the [operating model](01-charter/operating-model.md) and the [12-month build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md).
+- **Setting up a CoE?** Read the [operating model](01-charter/operating-model.md), the [12-month build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md) and the [milestone plans](05-milestone-plans).
 - **Proposing or building a use case?** See the [agent design patterns](03-standards/agent-design-patterns.md), [prompt library](03-standards/prompt-library.md) and [evaluation set templates](03-standards/evaluation-set-templates.md). The delivery method is in the [transformation playbook](https://github.com/kamilkolacek/ai-finance-transformation/tree/main/04-delivery).
 - **Preparing for an audit conversation?** See [documentation standards](03-standards/documentation-standards.md) and the [controls folder](https://github.com/kamilkolacek/ai-finance-transformation/tree/main/03-controls) in the transformation repo.
 
