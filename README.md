@@ -11,9 +11,9 @@ This repository is the companion to the [AI Finance Transformation Playbook](htt
 | [`01-charter`](01-charter) | [CoE charter](01-charter/coe-charter.md), [operating model](01-charter/operating-model.md), [roles and RACI](01-charter/roles-and-raci.md), [stakeholder interfaces](01-charter/stakeholder-interfaces.md) |
 | [`02-knowledge-base`](02-knowledge-base) | [Glossary](02-knowledge-base/glossary.md), [core concepts](02-knowledge-base/core-concepts.md), [tool landscape](02-knowledge-base/tool-landscape.md), [finance process primers](02-knowledge-base/finance-process-primers.md) |
 | [`03-standards`](03-standards) | [Tool and model approval criteria](03-standards/tool-and-model-approval-criteria.md), [prompt library](03-standards/prompt-library.md), [evaluation set templates](03-standards/evaluation-set-templates.md), [agent design patterns](03-standards/agent-design-patterns.md), [documentation standards](03-standards/documentation-standards.md) |
-| [`04-maturity-and-roadmap`](04-maturity-and-roadmap) | [Maturity model](04-maturity-and-roadmap/maturity-model.md), [12-month CoE build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md), [value scorecard](04-maturity-and-roadmap/value-scorecard.md) |
+| [`04-maturity-and-roadmap`](04-maturity-and-roadmap) | [Maturity model](04-maturity-and-roadmap/maturity-model.md), [12-month CoE build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md), [value scorecard](04-maturity-and-roadmap/value-scorecard.md), [CFO pitch deck](04-maturity-and-roadmap/coe-pitch-deck.pptx) |
 
-Every document is in Markdown with a formatted Word version beside it.
+Every document is in Markdown with a formatted Word version beside it. The pitch deck is a PowerPoint file.
 
 ## Start here
 
@@ -41,9 +41,10 @@ Markdown is the source of truth. To regenerate the Word files next to their sour
 
 ```bash
 ./scripts/build.sh --inplace     # or without --inplace to write Word and PDF to dist/
+node scripts/build_deck.js        # needs pptxgenjs, react, react-dom, react-icons, sharp
 ```
 
-Requires [pandoc](https://pandoc.org/installing.html) and `python-docx`.
+Requires [pandoc](https://pandoc.org/installing.html) and `python-docx` for the Word files.
 
 ## Author
 
