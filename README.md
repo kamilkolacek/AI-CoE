@@ -13,6 +13,7 @@ This repository is the companion to the [AI Finance Transformation Playbook](htt
 | [`03-standards`](03-standards) | [Tool and model approval criteria](03-standards/tool-and-model-approval-criteria.md), [prompt library](03-standards/prompt-library.md), [evaluation set templates](03-standards/evaluation-set-templates.md), [agent design patterns](03-standards/agent-design-patterns.md), [documentation standards](03-standards/documentation-standards.md) |
 | [`04-maturity-and-roadmap`](04-maturity-and-roadmap) | [Maturity model](04-maturity-and-roadmap/maturity-model.md), [12-month CoE build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md), [value scorecard](04-maturity-and-roadmap/value-scorecard.md), [CFO pitch deck](04-maturity-and-roadmap/coe-pitch-deck.pptx) |
 | [`05-milestone-plans`](05-milestone-plans) | [30-day plan](05-milestone-plans/30-day-plan.md), [90-day plan](05-milestone-plans/90-day-plan.md), [6-month plan](05-milestone-plans/6-month-plan.md), [1-year plan](05-milestone-plans/1-year-plan.md): goals, milestones, benchmarks and gate criteria |
+| [`06-agent-plans`](06-agent-plans) | [19 agent plans](06-agent-plans/README.md) across controllership, FP&A, order-to-cash, procure-to-pay, treasury, tax and finance systems: build, testing, human in the loop, governance, security, logs, audit and evals |
 
 Every document is in Markdown with a formatted Word version beside it. The pitch deck is a PowerPoint file.
 
