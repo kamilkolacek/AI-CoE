@@ -4,6 +4,10 @@ The operating manual and knowledge base for a Finance AI Center of Excellence (C
 
 This repository is the companion to the [AI Finance Transformation Playbook](https://github.com/kamilkolacek/ai-finance-transformation). The playbook is the **program**: a gated, 12-month effort that delivers the first wave of use cases. This repository is the **standing capability** that outlives the program: who the CoE is, how it runs, what standards it enforces, what it knows and how it matures.
 
+## Overview video
+
+[Watch the 60-second overview](media/AI-CoE%20Overview%20Video.mp4) (MP4, 1080p, with sound). It walks through the operating model, risk tiers, the nine design rules, the 19 agent plans, human review, the milestone gates and the maturity model, using the fictional Northwind Cloud figures from this repository.
+
 ## What's here
 
 | Folder | Contents |
@@ -14,6 +18,7 @@ This repository is the companion to the [AI Finance Transformation Playbook](htt
 | [`04-maturity-and-roadmap`](04-maturity-and-roadmap) | [Maturity model](04-maturity-and-roadmap/maturity-model.md), [12-month CoE build plan](04-maturity-and-roadmap/coe-12-month-build-plan.md), [value scorecard](04-maturity-and-roadmap/value-scorecard.md), [CFO pitch deck](04-maturity-and-roadmap/coe-pitch-deck.pptx) |
 | [`05-milestone-plans`](05-milestone-plans) | [30-day plan](05-milestone-plans/30-day-plan.md), [90-day plan](05-milestone-plans/90-day-plan.md), [6-month plan](05-milestone-plans/6-month-plan.md), [1-year plan](05-milestone-plans/1-year-plan.md): goals, milestones, benchmarks and gate criteria |
 | [`06-agent-plans`](06-agent-plans) | [19 agent plans](06-agent-plans/README.md) across controllership, FP&A, order-to-cash, procure-to-pay, treasury, tax and finance systems: build, testing, human in the loop, governance, security, logs, audit and evals |
+| [`media`](media) | [60-second overview video](media/AI-CoE%20Overview%20Video.mp4) of the CoE: operating model, risk tiers, design rules, the 19 agent plans, human review, milestone gates and maturity |
 
 Every document is in Markdown with a formatted Word version beside it. The pitch deck is a PowerPoint file.
 
